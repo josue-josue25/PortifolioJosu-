@@ -1,0 +1,644 @@
+@import url('https://fonts.googleapis.com/css2?family=Italiana&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&display=swap');
+
+
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    scroll-behavior: smooth;
+    padding: 0;
+}
+
+
+
+
+
+#divtraseira {
+
+    width: 100%;
+    height: auto;
+    background-color: rgb(20, 49, 78);
+
+
+}
+
+
+#div1 {
+    background-image: url(wp10724311.jpg);
+    width: 100%;
+    height: 100vh;
+    overflow: hidden;
+    background-size: cover;
+    background-position: 100% 100%;
+
+}
+
+
+#div2 {
+    width: 100%;
+    height: 20vh;
+    background-color:rgb(20, 49, 78);
+    border-radius: 100% 100% 0 0;
+    margin-top: -14.9vh;
+}
+
+
+.tit {
+    font-family: "Italiana", sans-serif;
+    font-size: 150px;
+    color: antiquewhite;
+    padding: 18vh;
+}
+
+.subtit{
+    font-family: "Italiana", sans-serif;
+    font-size: 20px;
+    padding: 0px 180px;
+    color: antiquewhite;
+    margin-top: -18.5vh;
+}
+
+@media (max-width: 1100px) {
+    .tit {
+        font-size: 100px;
+    }
+}
+
+@media (max-width: 833px) {
+    .tit {
+        font-size: 60px;
+    }
+}
+
+
+#div3 {
+    display: flex;
+    justify-content: center;
+    width: 100%;
+    height: 10vh;
+    margin-top: 15vh;
+    position: sticky;
+    top: 2.5vh;
+}
+
+
+#div4 {
+    height: 10vh;
+    background-color:#3f4a5e;
+    border-radius: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    justify-content: space-between;
+    border: 2px solid #000000;
+}
+
+
+
+
+
+.txt1 {
+    color: #cfd5e1;
+
+
+}
+
+
+#darkmodelabel input {
+    display: none;
+
+}
+
+
+
+
+#darkmodespan {
+    margin-left: 40px;
+    margin-top: 30px;
+    cursor: pointer;
+    background-color: #e1e1e6;
+    border-radius: 40px;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    width: 80px;
+    height: 40px;
+    display: block;
+    transition: background-color 0.3s;
+    position: relative;
+    border: solid black 2px;
+}
+
+.dkm #darkmodespan {
+    border: solid white 2px;
+}
+
+#darkmodespan::before {
+    content: "";
+    position: absolute;
+    width: 30px;
+    height: 30px;
+    top: 3.5px;
+    border-radius: 50%;
+    background-color: #1f1d1d;
+    left: 3px;
+    transition: transform 0.5s;
+}
+
+.dkm #darkmodespan::before {
+    background-color: #e1e1e6;
+    transition: 0.5s;
+}
+
+
+
+#darkmodeinput:checked+#darkmodespan {
+    background-color: #1f1d1d;
+    transition: 0.5s;
+}
+
+
+#darkmodeinput:checked+#darkmodespan::before {
+    transform: translateX(40px);
+}
+
+
+
+
+
+
+.dkm #div1 {
+    background-color: #3d485c;
+    transition: 0.5s;
+}
+
+
+.dkm #div2 {
+    background-color: rgb(4, 10, 31);;
+    transition: 0.5s;
+}
+
+
+.dkm .tit {
+    color: #000000;
+    transition: 0.5s;
+}
+
+.dkm .subtit {
+    color: #000000;
+    transition: 0.5s;
+}
+
+
+.dkm #divtraseira {
+    background-color: rgb(4, 10, 31);
+    transition: 0.5s;
+}
+
+
+.dkm #div4 {
+    background-color: #2b344e;
+    transition: 0.5s;
+    border: 2px solid #ffffff;
+}
+
+.dkm #div6 {
+    background-color: #454c5c;
+    transition: 0.5s;
+    border: 2px solid #ffffff;
+}
+
+.dkm #div8 {
+    color: #f0e6e6;
+    transition: 0.5s;
+}
+
+.dkm .conteudo {
+    background-color: #2b344e;
+    transition: 0.5s;
+}
+
+
+
+.btns:hover {
+    background-color: #353f52;
+    transition: 0.3s;
+}
+
+
+@keyframes subir {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+
+@keyframes flutuar {
+    0% {
+        transform: translateY(0) scale(1);
+    }
+
+    50% {
+        transform: translateY(-12px) scale(1.06);
+    }
+
+    100% {
+        transform: translateY(0) scale(1);
+    }
+}
+
+.btns {
+    text-decoration: none;
+    height: 7vh;
+    width: 250px;
+    background-color: #868ea0;
+    border-radius: 35px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    color: rgb(0, 0, 0);
+    margin-left: 30px;
+    margin-right: 30px;
+    font-size: 32px;
+    font-family: "Montserrat", sans-serif;;
+    cursor: pointer;
+    transition: 0.3s;
+    border: 2px solid #000000;
+}
+
+
+
+
+.btns :hover {
+    background-color: #4e5464;
+    transform: 0.3s;
+}
+
+.dkm .btns {
+    background-color: #3e4a66;
+    transition: 0.5s;
+    color: white;
+    border: 2px solid #ffffff;
+}
+
+#div5 {
+    width: 100%;
+    height: auto;
+    margin-top: 15vh;
+    display: flex;
+    justify-content: center;
+}
+
+#div6 {
+    height: auto;
+    width: 48%;
+    background-color: #637394;
+    border-radius: 35px;
+    border: 1px solid #000000;
+    display: flex;
+    align-items: center;
+    padding: 3vh 2%;
+    border: 2px solid #000000;
+
+}
+
+
+#div7 {
+    background-color: #a6aec1;
+    height: 310px;
+    width: 310px;
+    border-radius: 50%;
+    margin-left: 5%;
+}
+
+#imgsm {
+    height: 310px;
+    width: 310px;
+    border-radius: 50%;
+
+}
+
+#div8 {
+    height: auto;
+    width: 435px;
+    margin-left: 6vh;
+    font-size: 16.5px;
+    padding: 2vh 2vh;
+    color: #333;
+
+}
+
+.div9 {
+    width: 100%;
+    height: 9vh;
+    font-family: "Italiana", sans-serif;
+    font-size: 48px;
+    text-align: center;
+    margin-top: 16vh;
+    color: white
+}
+
+.div92 {
+    width: 100%;
+    height: 9vh;
+    font-family: "Italiana", sans-serif;
+    font-size: 48px;
+    text-align: center;
+    margin-top: 25vh;
+    color: white
+}
+
+#div10 {
+    margin-top: 25vh;
+    width: 100%;
+    height: 80vh;
+
+    display: grid;
+    grid-template-columns: repeat(3, 350px);
+    grid-template-rows: repeat(2, 350px);
+    justify-content: center;
+    padding: 4vh;
+}
+
+#div101 {
+    margin-top: 25vh;
+    width: 100%;
+    height: 80vh;
+
+    display: grid;
+    grid-template-columns: repeat(2, 350px);
+    grid-template-rows: repeat(2, 350px);
+    justify-content: center;
+    padding: 4vh;
+}
+
+.conteudo {
+    background-color: #3f4a5e;
+    margin: 5%;
+    border-radius: 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid #000000;
+}
+
+.dkm .conteudo{
+    border: 2px solid #ffffff;
+}
+
+
+.divprojetos {
+    border-radius: 20px;
+    height: 200px;
+    width: 260px;
+   background-color: #818aa0;
+    margin-top: 2vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 2px solid #000000;
+}
+
+.divprojetos img {
+    width: 100%;
+    height: 100%;
+    border-radius:200px ;
+    zoom: 10%;
+}
+
+.divprjt {
+    border-radius: 8px;
+    height: 60px;
+    width: 240px;
+    background-color: #868ea0;
+    margin-top: 1vh;
+    border: 2px solid #000000;
+}
+
+.divprjt2 {
+    border-radius: 28px;
+    height: 60px;
+    width: 240px;
+    background-color: #868ea0;
+    margin-top: 1vh;
+}
+
+
+
+
+
+.dkm .divprjt {
+    background-color: #3e4a66;
+    transition: 0.5s;
+    color: white;
+    border: 2px solid #ffffff;
+}
+
+.dkm .divprojetos {
+    background-color: #3e4a66;
+    transition: 0.5s;
+    border: 2px solid #ffffff;
+}
+
+.p_prjt{
+    text-align: center;
+  margin-top: 20px;
+  font-size: 25px;
+}
+
+.modal01{
+   
+    height: 45vh;
+    width: 40%;
+    margin: 27.5vh 30%;
+}
+
+
+
+#contato {
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    margin-top: 20vh;
+    padding-bottom: 10vh;
+}
+
+.formulario {
+    background-color: #3f4a5e;
+    width: 50%;
+    border-radius: 25px;
+    padding: 40px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    color: white;
+    font-family: "Italiana", sans-serif;
+    border: 2px solid #000000;
+}
+
+.dkm .formulario{
+    border: 2px solid #ffffff;
+    transition: 0.5s;
+    background-color:#2b344e;
+}
+
+.formulario input,
+.formulario textarea {
+    padding: 15px;
+    border: none;
+    border-radius: 10px;
+    font-size: 18px;
+    outline: none;
+    background-color: #9ea5b6;
+}
+
+.formulario button {
+    background-color: #425275;
+    color: white;
+    border: none;
+    padding: 15px;
+    border-radius: 10px;
+    font-size: 20px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.formulario button:hover {
+    background-color: #353f52;
+}
+
+#footer {
+    width: 100%;
+    background-color: #3f4a5e;
+    color: #ffffff;
+    font-family: "Italiana", sans-serif;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding-top: 4vh;
+    margin-top: 10vh;
+    border-top: 2px solid #425275;
+    box-shadow: 0 -5px 15px rgba(0, 0, 0, 0.3);
+}
+
+.dkm #footer {
+    background-color: #313c50;
+    transition: 0.5s;
+}
+
+.footer-container {
+    width: 80%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3vh;
+    padding-bottom: 3vh;
+}
+
+.footer-left h3 {
+    font-size: 28px;
+    color: #ffffff;
+}
+
+.footer-left p {
+    font-size: 16px;
+    color: #dcdcdc;
+    margin-top: 10px;
+}
+
+.footer-center a {
+    color: #dcdcdc;
+    text-decoration: none;
+    margin: 0 20px;
+    font-size: 20px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.footer-center a:hover {
+    color: #ffffff;
+    transform: translateY(-3px);
+}
+
+.footer-right a {
+    color: #ffffff;
+    font-size: 28px;
+    margin: 0 10px;
+    transition: color 0.3s, transform 0.3s;
+}
+
+.footer-right a:hover {
+    color: #9ea5b6;
+    transform: scale(1.2);
+}
+
+.footer-bottom {
+    width: 100%;
+    background-color: #2e3645;
+    text-align: center;
+    padding: 15px 0;
+    font-size: 14px;
+    color: #b8c1d1;
+    border-top: 1px solid #425275;
+}
+
+.dkm #footer {
+    background-color: #28303f;
+    color: #e1e1e6;
+    transition: 0.4s;
+}
+
+.dkm .footer-bottom {
+    background-color: #1f2633;
+}
+
+.pprjt2{
+
+font-size: 34px;
+color: white;
+}
+
+.aprjt2{
+    height: 100%;
+    width: 100%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 28px;
+    text-decoration: none;
+    border: 2px solid #000000;
+}
+
+.aprjt2:hover{
+    background-color: #65708b;
+    transition: 0.4s;
+    height: 64px;
+    width: 244px;
+}
+
+
+.dkm .aprjt2{
+    transition: 0.5s;
+    background-color: #3e4a66;
+    transition: 0.5s;
+    border: 2px solid #ffffff;
+}
+
+
+
+.dkm .formContato{
+    background-color: #313c50;
+    transition: 0.5s;
+}
+
+
+
